@@ -1,0 +1,46 @@
+# ---> Go
+# Скомпилированные бинарники
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Тестовые бинарники
+*.test
+
+# Скомпилированные объекты
+*.out
+
+# Папка для зависимостей
+vendor/
+
+# Go workspace / IDE
+.idea/
+.vscode/
+.fleet/
+*.swp
+
+# Кэш
+*.log
+*.tmp
+*.cache/
+*.DS_Store
+
+# go modules / build
+bin/
+build/
+dist/
+
+# Настройки ОС
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Переменные окружения и секреты
+.env
+.env.*
+
+# Сгенерированные файлы
+coverage.out
+*.coverprofile
